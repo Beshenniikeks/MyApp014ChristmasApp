@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/countdownFragment">
+
+    <fragment
+        android:id="@+id/countdownFragment"
+        android:name="com.example.myapp014achristmasapp.ui.CountdownFragment"
+        android:label="@string/countdown"
+        tools:layout="@layout/fragment_countdown" />
+
+    <fragment
+        android:id="@+id/treeFragment"
+        android:name="com.example.myapp014achristmasapp.ui.TreeFragment"
+        android:label="@string/tree"
+        tools:layout="@layout/fragment_tree" />
+
+    <fragment
+        android:id="@+id/wishlistFragment"
+        android:name="com.example.myapp014achristmasapp.ui.WishlistFragment"
+        android:label="@string/wishlist"
+        tools:layout="@layout/fragment_wishlist">
+
+        <!-- Přechod ze seznamu na úpravu jednoho přání -->
+        <action
+            android:id="@+id/action_wishlistFragment_to_editWishFragment"
+            app:destination="@id/editWishFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/editWishFragment"
+        android:name="com.example.myapp014achristmasapp.ui.EditWishFragment"
+        android:label="@string/edit_wish"
+        tools:layout="@layout/fragment_edit_wish">
+
+        <!-- id přání, které se má upravit -->
+        <argument
+            android:name="wishId"
+            app:argType="long" />
+    </fragment>
+
+</navigation>

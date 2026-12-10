@@ -1,0 +1,52 @@
+<resources>
+    <string name="app_name">Vánoce</string>
+
+    <!-- Názvy obrazovek (dolní lišta + Toolbar) -->
+    <string name="countdown">Odpočet</string>
+    <string name="tree">Stromeček</string>
+    <string name="wishlist">Přání</string>
+    <string name="edit_wish">Upravit přání</string>
+
+    <!-- Odpočet -->
+    <string name="until_christmas">Do Štědrého dne zbývá</string>
+    <string name="merry_christmas">Veselé Vánoce! 🎄</string>
+    <string name="gifts">🎁 Dárky</string>
+    <string name="open_wishlist">Seznam přání</string>
+    <string name="open_tree">Ozdobit stromeček</string>
+    <string name="traditions">✨ Vánoční tradice</string>
+    <string name="next_tradition">Další tradice</string>
+
+    <!-- Stromeček -->
+    <string name="tree_hint">Vyber ozdobu a ťukni na stromeček. Ťuknutím na ozdobu ji zase sundáš.</string>
+    <string name="lights">Světýlka</string>
+    <string name="decorate_random">Ozdobit náhodně</string>
+    <string name="remove_all">Sundat vše</string>
+
+    <!-- Seznam přání -->
+    <string name="wish_title">Dárek / přání</string>
+    <string name="for_whom">Pro koho</string>
+    <string name="price">Cena (Kč)</string>
+    <string name="add_wish">Přidat na seznam</string>
+    <string name="filter_all">Vše</string>
+    <string name="filter_to_buy">Koupit</string>
+    <string name="filter_bought">Koupeno</string>
+    <string name="empty_wishlist">Zatím tu nic není. Napiš Ježíškovi! ✉️</string>
+    <string name="bought">Už koupeno</string>
+    <string name="save">Uložit</string>
+    <string name="cancel">Zrušit</string>
+    <string name="delete">Smazat</string>
+
+    <!-- České vánoční tradice – zobrazují se na obrazovce Odpočet -->
+    <string-array name="traditions">
+        <item>Na Štědrý den se postí, aby člověk večer uviděl zlaté prasátko.</item>
+        <item>Rozkrojte jablko napříč – hvězdička z jadérek věští zdraví v příštím roce.</item>
+        <item>Lití olova do vody prozradí, co vás čeká v novém roce.</item>
+        <item>Svobodné dívky házejí botou přes rameno – špička ke dveřím znamená svatbu.</item>
+        <item>Pod talíř se dává rybí šupina, aby se v peněžence držely peníze.</item>
+        <item>Pouštění lodiček z ořechových skořápek se svíčkou ukáže, kdo zůstane doma.</item>
+        <item>Ke štědrovečernímu stolu se prostírá o talíř navíc pro nečekaného hosta.</item>
+        <item>Na Barboru (4. 12.) se řežou třešňové větvičky – rozkvetou-li do Vánoc, je to dobré znamení.</item>
+        <item>Od štědrovečerního stolu se nevstává, dokud nedojí všichni.</item>
+        <item>Dárky v Česku nosí Ježíšek – zazvoní zvoneček a pod stromečkem je nadělení.</item>
+    </string-array>
+</resources>

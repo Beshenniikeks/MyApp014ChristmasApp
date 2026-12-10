@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- id položek musí být stejné jako id fragmentů v nav_graph.xml -->
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/countdownFragment"
+        android:title="@string/countdown"
+        android:icon="@android:drawable/ic_menu_recent_history" />
+
+    <item
+        android:id="@+id/treeFragment"
+        android:title="@string/tree"
+        android:icon="@android:drawable/btn_star_big_on" />
+
+    <item
+        android:id="@+id/wishlistFragment"
+        android:title="@string/wishlist"
+        android:icon="@android:drawable/ic_menu_agenda" />
+</menu>

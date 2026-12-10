@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Vánoční stromeček: kmen a tři patra jehličí (viewport 300 x 400) -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="300dp"
+    android:height="400dp"
+    android:viewportWidth="300"
+    android:viewportHeight="400">
+    <!-- Kmen -->
+    <path android:fillColor="@color/brown" android:pathData="M129,344 L171,344 L171,388 L129,388 Z" />
+    <!-- Spodní patro -->
+    <path android:fillColor="@color/green_dark" android:pathData="M150,168 L288,344 L12,344 Z" />
+    <!-- Prostřední patro -->
+    <path android:fillColor="@color/green" android:pathData="M150,88 L252,248 L48,248 Z" />
+    <!-- Horní patro -->
+    <path android:fillColor="@color/green_dark" android:pathData="M150,32 L216,152 L84,152 Z" />
+</vector>
